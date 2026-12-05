@@ -1,0 +1,14 @@
+spring:
+  application:
+    name: api
+  datasource:
+    url: jdbc:postgresql://localhost:5432/coursemate
+    username: ${COURSEMATE_DB_USERNAME}
+    password: ${COURSEMATE_DB_PASSWORD}
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+
+server:
+  port: 8080
